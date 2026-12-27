@@ -76,7 +76,7 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
     menu_items={
-        "Get help": "https://github.com/joshuajaimon7/grantdiscovery",
+        "Get help": "https://github.com/thesteamery/grantdiscovery",
         "About": "STEAMery Grant Discovery Tool — volunteer project, Brown County Indiana",
     },
 )
@@ -739,5 +739,5 @@ if st.session_state.results is not None:
 
 **Alternative**: once you've run the full search and committed `report.html` to GitHub,
 enable GitHub Pages (repo Settings → Pages → main branch → Save) and she can just
-visit: `https://joshuajaimon7.github.io/grantdiscovery/`
+visit: `https://thesteamery.github.io/grantdiscovery/`
             """)

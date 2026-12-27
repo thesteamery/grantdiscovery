@@ -8,8 +8,8 @@ A volunteer research tool for **The STEAMery** — a STEAM education nonprofit i
 
 | Report | What it shows | Updated | Script |
 |---|---|---|---|
-| [Open grant opportunities](https://joshuajaimon7.github.io/grantdiscovery/opportunities.html) | Open federal grants from Grants.gov with deadlines, award ranges and an eligibility verdict | Daily | `opportunity_engine.py` |
-| [Foundation research](https://joshuajaimon7.github.io/grantdiscovery/report.html) | Private foundations from tax filings: funders to research, **not** open grants | Monthly | `steamery_grant_finder.py` |
+| [Open grant opportunities](https://thesteamery.github.io/grantdiscovery/opportunities.html) | Open federal grants from Grants.gov with deadlines, award ranges and an eligibility verdict | Daily | `opportunity_engine.py` |
+| [Foundation research](https://thesteamery.github.io/grantdiscovery/report.html) | Private foundations from tax filings: funders to research, **not** open grants | Monthly | `steamery_grant_finder.py` |
 
 ### Grant Opportunity Engine (`opportunity_engine.py`)
 

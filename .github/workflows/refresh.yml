@@ -60,5 +60,5 @@ jobs:
       - name: Summary
         run: |
           echo "✅ Grant report updated!"
-          echo "📊 View results at: https://joshuajaimon7.github.io/grantdiscovery/"
-          echo "📄 Direct report:   https://joshuajaimon7.github.io/grantdiscovery/report.html"
+          echo "📊 View results at: https://thesteamery.github.io/grantdiscovery/"
+          echo "📄 Direct report:   https://thesteamery.github.io/grantdiscovery/report.html"
