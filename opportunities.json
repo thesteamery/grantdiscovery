@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 18:55 UTC",
+  "generated_at": "2027-01-01 18:58 UTC",
   "tool": "STEAMery Grant Opportunity Engine 1.0",
   "source": "Grants.gov search2 and fetchOpportunity APIs",
   "profile": {
@@ -17,13 +17,13 @@
     ]
   },
   "counts": {
-    "eligible": 24,
-    "needs review": 75,
+    "eligible": 23,
+    "needs review": 73,
     "not eligible": 0,
-    "not screened": 769,
+    "not screened": 770,
     "closed": 9,
-    "checked": 99,
-    "listings": 877,
+    "checked": 96,
+    "listings": 875,
     "top_picks": 3
   },
   "opportunities": [
@@ -105,40 +105,40 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "00",
-          "label": "State governments"
+          "id": "01",
+          "label": "County governments"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "20",
-          "label": "Private institutions of higher education"
+          "id": "00",
+          "label": "State governments"
         },
         {
-          "id": "02",
-          "label": "City or township governments"
+          "id": "05",
+          "label": "Independent school districts"
         },
         {
           "id": "04",
           "label": "Special district governments"
         },
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "05",
-          "label": "Independent school districts"
+          "id": "02",
+          "label": "City or township governments"
         }
       ],
       "eligibility_text": "",
@@ -179,62 +179,60 @@
       "top_pick": true
     },
     {
-      "id": "364019",
-      "number": "TAT-FY27",
-      "title": "Technical Assistance and Training Grant Program",
-      "agency": "Rural Utilities Service",
+      "id": "318918",
+      "number": "NNH19ZHA001C",
+      "title": "National Space Grant College and Fellowship Program - Opportunities in NASA STEM FY 2020 \u2013 2024",
+      "agency": "National Aeronautics and Space Administration",
       "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/364019",
-      "open_date": "2026-10-01",
-      "close_date": "2026-12-31",
-      "close_date_note": "",
+      "url": "https://www.grants.gov/search-results-detail/318918",
+      "open_date": "2019-07-29",
+      "close_date": null,
+      "close_date_note": "rolling or not stated: no deadline in the listing",
       "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": false,
+      "award_ceiling": 700000,
+      "award_text": "up to $700,000",
+      "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         }
       ],
-      "eligibility_text": "(a) Entities eligible for grants must be private nonprofit organizations with tax exempt status, designated by the Internal Revenue Service. A nonprofit organization is defined as any corporation, trust, association, cooperative, or other organization that:(1) Is operated primarily for scientific, education, service, charitable, or similar purposes in the public interest.(2) Is not organized primarily for profit.(3) Uses its net proceeds to maintain, improve, and/or expand its operations.(b) Entities must be legally established and located within a state as defined in \u00a71775.2.(c) Organizations must be incorporated by December 31 of the year the application period occurs to be eligible for funds.(d) Private businesses, Federal agencies, public bodies, and individuals are ineligible for these grants.(e) Applicants must also have the proven ability, background, experience (as evidenced by the organization's satisfactory completion of project(s) similar to those proposed), legal authority, and actual capacity to provide technical assistance and/or training on a regional basis to associations as provided in \u00a71775.33. To meet the requirement of actual capacity, an applicant must either:(1) Have the necessary resources to provide technical assistance and/or training to associations in rural areas through its staff, or (2) Be assisted by an affiliate or member organization which has such background and experience, and which agrees, in writing, that it will provide the assistance, or (3) Contract with a nonaffiliated organization for not more than 49 percent of the grant to provide the proposed assistance. Eligible Projects. Grants may be made to organizations as defined in \u00a71775.35 to enable such organizations to assist associations to: (a) Identify and evaluate solutions to water problems of associations in rural areas relating to source, storage, treatment, and/or distribution (b) Identify and evaluate solutions to waste problems of associations in rural areas relating to collection, treatment, and/or disposal (c ) Prepare water and/or waste disposal loan/grant applications (d) Provide technical assistance/training to association personnel that will improve the management, operation, and maintenance of water and waste facilities (e) Pay the expenses associated with providing the technical assistance and/or training authorized in paragraphs (a) through (d) of this section.",
+      "eligibility_text": "Space Grant Lead Institutions as defined here: https://www.nasa.gov/offices/education/programs/national/spacegrant/home/Space_Grant_Consortium_Websites.html",
       "categories": [
         {
-          "id": "CD",
-          "label": "Community Development"
-        },
-        {
-          "id": "ELT",
-          "label": "Employment, Labor and Training"
-        },
-        {
-          "id": "ENV",
-          "label": "Environment"
+          "id": "ED",
+          "label": "Education"
         }
       ],
-      "summary": "Funds may be used to pay expenses associated with providing technical assistance and/or training (TAT) to: Identify and evaluate solutions to water problems relating to source, storage, treatment, or distribution; identify and evaluate solutions to waste problems relating to collection, treatment, or disposal: assist applicants, that have filed a pre-application with RUS, in the preparation of water and/or waste loan and/or grant applications; and/or provide technical assistance and/or training to water/wastewater system personnel that will improve the management, operation and maintenance of water and waste disposal facilities. Grant funds may not be used to duplicate current services, such as those performed by an association\u2019s consultant in developing a project; fund political or lobbying activities; pay for capital assets; purchase real estate or vehicles; improve or renovate office space, or repair and maintain privately owned property; pay the costs for construction, improvement, rehabilitation, modification or operation and maintenance of water, wastewater, and solid waste disposal facilities; and pay costs incurred prior to effective date of grant.",
-      "last_updated": "Oct 01, 2026 03:10:11 PM EDT",
+      "summary": "This Cooperative Agreement Notice is a multi-year award thataims to contribute to NASA\u2019s mission, Office of STEM Education priorities,Co-STEM goals, Mission Directorate collaborations, and state based needs. The multi-year award will be available to allSpace Grant Consortia who will work with the Office of STEM Engagement tofulfill these objectives. Through thecombined efforts of the Space Grant Consortia, this program will 1) enablecontributions to NASA\u2019s work, 2) build a diverse, skilled future workforce, and3) strengthen understanding of STEM through powerful connections to NASA. The program will focus on providingopportunities for students to engage with NASA\u2019s aeronautics, space, andscience people, content, and facilities in support of a diverse future NASA andaerospace industry workforce, as well as, providingopportunities for students to contribute to NASA\u2019s aeronautics, space, andscience missions and work in exploration and discovery through MissionDirectorate collaborations. Everyinstitution that intends to submit a proposal to this NRA, including theproposed prime award or any partner whether an education institution, and otherorganizations that will serve as sub-awardees or contractors, must be registered in NSPIRES . Electronicsubmission of proposals is required by the due date and must be submitted byan authorized official of the proposing organization . Such registrationmust identify the authorized organizational representative(s) who will submitthe electronic p",
+      "last_updated": "Jul 29, 2019 02:49:05 PM EDT",
       "matched_searches": [
+        "STEM education",
+        "science education youth",
         "rural education",
         "workforce training",
+        "arts education",
         "agriculture youth education",
-        "small business technical assistance rural"
+        "computer science education"
       ],
-      "verdict": "eligible",
+      "verdict": "needs review",
       "reasons": [
-        "501(c)(3) nonprofits are a listed applicant type"
+        "Eligibility is 'Other': the notice text decides",
+        "Listing says cost sharing or matching is required"
       ],
       "evidence": [],
       "flags": [
-        "Closes soon: 2026-12-31"
+        "No deadline listed: check the notice"
       ],
-      "relevance": 10,
+      "relevance": 15,
       "relevance_terms": [
-        "title:training",
-        "title:technical assistance",
-        "category:Community Development",
-        "category:Employment, Labor and Training"
+        "title:stem",
+        "title:-fellowship",
+        "education",
+        "student",
+        "workforce",
+        "category:Education"
       ],
       "top_pick": true
     },
@@ -639,149 +637,6 @@
       "top_pick": false
     },
     {
-      "id": "360205",
-      "number": "USDA-NIFA-AFRI-011134",
-      "title": "Agriculture and Food Research Initiative Competitive Grants Program Foundational and Applied Science Program",
-      "agency": "National Institute of Food and Agriculture",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/360205",
-      "open_date": "2025-08-01",
-      "close_date": "2026-12-31",
-      "close_date_note": "",
-      "award_floor": 10000,
-      "award_ceiling": 10000000,
-      "award_text": "$10,000 \u2013 $10,000,000",
-      "cost_sharing": false,
-      "applicant_types": [
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        }
-      ],
-      "eligibility_text": "Eligibility Requirements Applicants for AFRI must meet all the requirements discussed in this RFA. Failure to meet the eligibility criteria by the application deadline may result in exclusion from consideration or, preclude NIFA from making an award. For those new to Federal financial assistance, NIFA\u2019s About Grants provides highly recommended information about grants and other resources to help understand the Federal awards process. Eligibility is linked to the project type as specified below. 1. Research, Education or Extension Projects Eligible applicants for single-function Research, Education or Extension Projects include: a) State Agricultural Experiment Station; b) colleges and universities (including junior colleges offering associate degrees or higher); c) university research foundations; d) other research institutions and organizations; e) Federal agencies; f) national laboratories; g) private organizations or corporations; h) individuals who are U.S. citizens, nationals, or permanent residents; and i) any group consisting of two or more entities identified in a) through h). Eligible institutions do not include foreign and international organizations. 2. Integrated Projects Eligible applicants for Integrated Projects include: a) colleges and universities; b) 1994 Land-Grant Institutions; and c) Hispanic-serving agricultural colleges and universities (see NIFA's Hispanic-Serving Agricultural Colleges and Universities page). For item a) under Integrated Projects, the terms \"college\" and \"university\" mean an educational institution in any state which a) admits as regular students only persons having a certificate of graduation from a school providing secondary education, or the recognized equivalent of such a certificate; b) is legally authorized within such state to provide a program of education beyond secondary education; c) provides an educational program for which a bachelor\u2019s degree or any other higher degree is awarded; d) is a public or other nonprofit institution; and e) is accredited by a nationally recognized accrediting agency or association. A research foundation maintained by a college or university is eligible to receive an award under this program. 3. Food and Agricultural Science Enhancement Grants Part II \u00a7 C.2 contains the eligibility details for Food and Agricultural Science Enhancement (FASE) Grants. Note that under the FASE program, New Investigator Standard, New Investigator Seed, Strengthening Standard, Strengthening Workshop, Strengthening Seed, Equipment and Sabbatical Grants are solicited by specific program area priorities in this RFA. Not all grant types are solicited by every program area priority in this RFA and only grant types specifically solicited by each specific program area priority, as identified in the Program Area Descriptions of Part I \u00a7 C, will be considered for review.",
-      "categories": [
-        {
-          "id": "AG",
-          "label": "Agriculture"
-        }
-      ],
-      "summary": "The AFRI Foundational and Applied Science Program supports grants in six AFRI priority areas to advance knowledge in both fundamental and applied sciences important to agriculture. The six priority areas are: Plant Health and Production and Plant Products; Animal Health and Production and Animal Products; Food Safety, Nutrition, and Health; Bioenergy, Natural Resources, and Environment; Agriculture Systems and Technology; and Agriculture Economics and Rural Communities. Research-only, extension-only, and integrated research, education and/or extension projects are solicited in this Request for Applications (RFA). See Foundational and Applied Science RFA for specific detail.",
-      "last_updated": "Aug 01, 2025 03:30:57 PM EDT",
-      "matched_searches": [
-        "STEM education",
-        "science education youth",
-        "informal science learning",
-        "rural education",
-        "rural community development",
-        "workforce training",
-        "arts education",
-        "museum library learning",
-        "agriculture youth education",
-        "computer science education",
-        "small business technical assistance rural",
-        "humanities community"
-      ],
-      "verdict": "needs review",
-      "reasons": [
-        "Eligibility is 'Other': the notice text decides",
-        "Mentions universities as applicants"
-      ],
-      "evidence": [
-        "\u2026ch, Education or Extension Projects include: a) State Agricultural Experiment Station; b) colleges and universities (including junior colleges offering associate degrees or higher); c) university resear\u2026"
-      ],
-      "flags": [
-        "Closes soon: 2026-12-31",
-        "Very large program: awards may favour established organisations"
-      ],
-      "relevance": 16,
-      "relevance_terms": [
-        "title:science",
-        "title:agricultur",
-        "title:food",
-        "title:-research",
-        "technology",
-        "education",
-        "rural",
-        "-health",
-        "category:Agriculture"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "361169",
-      "number": "USDA-NIFA-AFRI-011596",
-      "title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
-      "agency": "National Institute of Food and Agriculture",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/361169",
-      "open_date": "2026-01-20",
-      "close_date": "2026-12-31",
-      "close_date_note": "",
-      "award_floor": 10000,
-      "award_ceiling": 650000,
-      "award_text": "$10,000 \u2013 $650,000",
-      "cost_sharing": true,
-      "applicant_types": [
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        }
-      ],
-      "eligibility_text": "Eligibility Requirements - Applicants for AFRI must meet all the requirements discussed in this NOFO. Failure to meet the eligibility criteria by the application deadline may result in exclusion from consideration or preclude NIFA from making an award. For those new to Federal financial assistance, NIFA\u2019s About Grants provides highly recommended information about grants and other resources to help understand the Federal awards process. Eligibility is linked to the project type as specified below.1. Research, Education, or Extension Projects Eligible applicants for single-function Research, Education or Extension Projects include:a) State Agricultural Experiment Station;b) colleges and universities (including junior colleges offering associate degrees or higher);c) university research foundations;d) other research institutions and organizations;e) Federal agencies;f) national laboratories;g) private organizations or corporations;h) individuals who are U.S. citizens, nationals, or permanent residents; andi) any group consisting of two or more entities identified in a) through h).Eligible institutions do not include foreign and international organizations.2. Integrated ProjectsEligible applicants for Integrated Projects include: a) colleges and universities;b) 1994 Land-Grant Institutions; andc) Hispanic-serving agricultural colleges and universities (see NIFA\u2019s Hispanic-Serving Agricultural Colleges and Universities page).For item a) under Integrated Projects, the terms \u201ccollege\u201d and \u201cuniversity\u201d mean an educational institution in any state which: a) admits as regular students only persons having a certificate of graduation from a school providing secondary education, or the recognized equivalent of such a certificate; b) is legally authorized within such state to provide a program of education beyond secondary education; c) provides an educational program for which a bachelor\u2019s degree or any other higher degree is awarded; d) is a public or other nonprofit institution; and e) is accredited by a nationally recognized accrediting agency or association. A research foundation maintained by a college or university is eligible to receive an award under this program.3. Food and Agricultural Science Enhancement GrantsPart II, C.2 contains the eligibility details for Food and Agricultural Science Enhancement (FASE) Grants. Note that under FASE opportunity, only Strengthening Standard, Predoctoral Fellowship Grants, Postdoctoral Fellowship Grants, and Strengthening Workshop are solicited in this NOFO.Applicants must respond to the Program Area Priorities and deadlines found in Part I, C. Grant recipients may subcontract to organizations not eligible to apply provided such organizations are necessary for the conduct of the project. Failure to meet an eligibility criterion by the application deadline may result in the application being excluded from consideration or, even though an application may be reviewed, will preclude NIFA from making an award (see Part III, B).USDA will not accept competitive applications for grants and cooperative agreements submitted for due dates after June 20, 2025, and/or research and development (R&D) contract proposals submitted to solicitations issued after June 20, 2025, for dangerous gain-of-function research, as defined in Section 8 of E.O. 14292.",
-      "categories": [
-        {
-          "id": "AG",
-          "label": "Agriculture"
-        }
-      ],
-      "summary": "The Agriculture and Food Research Initiative - Education and Workforce Development (EWD) focuses on developing the next generation of research, education, and extension professionals in the food and agricultural sciences. The National Institute of Food and Agriculture (NIFA) requests applications for the AFRI\u2019s Education and Workforce Development program areas to support: 1. professional development opportunities for K-14 educational professionals; 2. non-formal education that cultivates food and agricultural interest in youth; 3. workforce training at community, junior, and technical colleges; 4. training of undergraduate students in research and extension; 5. fellowships for predoctoral candidates; 6. fellowships for postdoctoral scholars; and 7. education and workforce development workshop grants.",
-      "last_updated": "Jan 22, 2026 04:41:37 PM EST",
-      "matched_searches": [
-        "STEM education",
-        "science education youth",
-        "informal science learning",
-        "rural education",
-        "rural community development",
-        "workforce training",
-        "arts education",
-        "museum library learning",
-        "agriculture youth education",
-        "computer science education",
-        "small business technical assistance rural",
-        "humanities community"
-      ],
-      "verdict": "needs review",
-      "reasons": [
-        "Eligibility is 'Other': the notice text decides",
-        "Mentions universities as applicants",
-        "Listing says cost sharing or matching is required"
-      ],
-      "evidence": [
-        "\u2026arch, Education or Extension Projects include:a) State Agricultural Experiment Station;b) colleges and universities (including junior colleges offering associate degrees or higher);c) university researc\u2026"
-      ],
-      "flags": [
-        "Closes soon: 2026-12-31"
-      ],
-      "relevance": 15,
-      "relevance_terms": [
-        "title:education",
-        "title:workforce",
-        "title:agricultur",
-        "title:food",
-        "title:-research",
-        "science",
-        "youth",
-        "student",
-        "community",
-        "training",
-        "-postdoctoral",
-        "-fellowship",
-        "-undergraduate",
-        "category:Agriculture"
-      ],
-      "top_pick": false
-    },
-    {
       "id": "362034",
       "number": "NOAA-NMFS-AK-2026-33268",
       "title": "2026 Alaska Marine Education and Training Mini-Grant Program",
@@ -797,50 +652,6 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "21",
-          "label": "Individuals"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
@@ -849,8 +660,52 @@
           "label": "City or township governments"
         },
         {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "21",
+          "label": "Individuals"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
         }
       ],
       "eligibility_text": "Eligible applicants are individuals as legal entities (such as sole proprietorships or limited liability companies); commercial organizations; state, local, and tribal governments; institutions of higher education; and nonprofits. Federal agencies and their employees, as well as Federal instrumentalities (including employees and members), are not eligible to apply.",
@@ -922,64 +777,6 @@
         "category:Education",
         "category:Food and Nutrition",
         "category:Science and Technology and other Research and Development"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "318918",
-      "number": "NNH19ZHA001C",
-      "title": "National Space Grant College and Fellowship Program - Opportunities in NASA STEM FY 2020 \u2013 2024",
-      "agency": "National Aeronautics and Space Administration",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/318918",
-      "open_date": "2019-07-29",
-      "close_date": null,
-      "close_date_note": "rolling or not stated: no deadline in the listing",
-      "award_floor": null,
-      "award_ceiling": 700000,
-      "award_text": "up to $700,000",
-      "cost_sharing": true,
-      "applicant_types": [
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        }
-      ],
-      "eligibility_text": "Space Grant Lead Institutions as defined here: https://www.nasa.gov/offices/education/programs/national/spacegrant/home/Space_Grant_Consortium_Websites.html",
-      "categories": [
-        {
-          "id": "ED",
-          "label": "Education"
-        }
-      ],
-      "summary": "This Cooperative Agreement Notice is a multi-year award thataims to contribute to NASA\u2019s mission, Office of STEM Education priorities,Co-STEM goals, Mission Directorate collaborations, and state based needs. The multi-year award will be available to allSpace Grant Consortia who will work with the Office of STEM Engagement tofulfill these objectives. Through thecombined efforts of the Space Grant Consortia, this program will 1) enablecontributions to NASA\u2019s work, 2) build a diverse, skilled future workforce, and3) strengthen understanding of STEM through powerful connections to NASA. The program will focus on providingopportunities for students to engage with NASA\u2019s aeronautics, space, andscience people, content, and facilities in support of a diverse future NASA andaerospace industry workforce, as well as, providingopportunities for students to contribute to NASA\u2019s aeronautics, space, andscience missions and work in exploration and discovery through MissionDirectorate collaborations. Everyinstitution that intends to submit a proposal to this NRA, including theproposed prime award or any partner whether an education institution, and otherorganizations that will serve as sub-awardees or contractors, must be registered in NSPIRES . Electronicsubmission of proposals is required by the due date and must be submitted byan authorized official of the proposing organization . Such registrationmust identify the authorized organizational representative(s) who will submitthe electronic p",
-      "last_updated": "Jul 29, 2019 02:49:05 PM EDT",
-      "matched_searches": [
-        "STEM education",
-        "science education youth",
-        "rural education",
-        "workforce training",
-        "arts education",
-        "agriculture youth education",
-        "computer science education"
-      ],
-      "verdict": "needs review",
-      "reasons": [
-        "Eligibility is 'Other': the notice text decides",
-        "Listing says cost sharing or matching is required"
-      ],
-      "evidence": [],
-      "flags": [
-        "No deadline listed: check the notice"
-      ],
-      "relevance": 15,
-      "relevance_terms": [
-        "title:stem",
-        "title:-fellowship",
-        "education",
-        "student",
-        "workforce",
-        "category:Education"
       ],
       "top_pick": false
     },
@@ -1227,28 +1024,20 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "13",
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
           "id": "01",
           "label": "County governments"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "20",
@@ -1257,6 +1046,14 @@
         {
           "id": "00",
           "label": "State governments"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "Foreign entities are not eligible to compete for, or receive, awards made under this announcement. Faith-based and community organizations that meet the eligibility requirements are eligible to receive awards under this funding opportunity announcement.",
@@ -1425,32 +1222,20 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         },
         {
           "id": "05",
           "label": "Independent school districts"
         },
         {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "01",
+          "label": "County governments"
         },
         {
           "id": "02",
@@ -1463,6 +1248,18 @@
         {
           "id": "20",
           "label": "Private institutions of higher education"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         }
       ],
       "eligibility_text": "NPS is authorized to enter into cooperative agreements with any entity type (e.g., states, subdivisions of states, territories, Indian tribes, public or private nonprofit organizations, and institutions of higher education) qualified as youth or conservation organizations to perform appropriate conservation projects.Non-profit applicants must be Section 501(c)(3) compliant. Non-Profit Organizations Section 501(c)(3) of the IRS code exempts payment of federal income taxes for charitable, religious, scientific, literary and educational organizations. It is the most commonly used section in the IRS code granting tax exemption. Unless a non-profit corporation files a 501(c)(3) application with the IRS, it will not be exempt from paying federal income taxes. For-profit entities are not eligible to apply.In accordance with 16 U.S.C. \u00a7 1723, Public Land Corps Programs, participants under this agreement shall consist of individuals between the ages of 16 and 30, and 35 for veterans, who satisfy the criteria specified in 16 USC 1723, Special Rules for Certain Youth Programs.",
@@ -1872,14 +1669,6 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
           "id": "01",
           "label": "County governments"
         },
@@ -1888,12 +1677,12 @@
           "label": "State governments"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
           "id": "20",
           "label": "Private institutions of higher education"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "02",
@@ -1902,6 +1691,14 @@
         {
           "id": "04",
           "label": "Special district governments"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "",
@@ -2309,18 +2106,6 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
@@ -2329,16 +2114,24 @@
           "label": "City or township governments"
         },
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "23",
           "label": "Small businesses"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
         },
         {
           "id": "12",
@@ -2347,6 +2140,10 @@
         {
           "id": "13",
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
         }
       ],
       "eligibility_text": "",
@@ -2516,8 +2313,52 @@
       "cost_sharing": false,
       "applicant_types": [
         {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
           "id": "23",
           "label": "Small businesses"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
           "id": "05",
@@ -2528,56 +2369,12 @@
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "You can apply if you are a domestic public or private, non-profit or for-profit entity.\"Domestic\" means the 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the Northern Mariana Islands, American Samoa, Guam, the U.S. Virgin Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau.",
@@ -2592,7 +2389,8 @@
       "matched_searches": [
         "rural education",
         "rural community development",
-        "small business technical assistance rural"
+        "small business technical assistance rural",
+        "humanities community"
       ],
       "verdict": "eligible",
       "reasons": [
@@ -2679,52 +2477,52 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "22",
           "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
         },
         {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "02",
-          "label": "City or township governments"
+          "id": "23",
+          "label": "Small businesses"
         },
         {
           "id": "08",
           "label": "Public housing authorities/Indian housing authorities"
         },
         {
-          "id": "00",
-          "label": "State governments"
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "20",
           "label": "Private institutions of higher education"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "Hispanic-Serving Institutions (HSIs); Historically Black Colleges and Universities (HBCUs); Tribally Controlled Colleges and Universities (TCCUs); and Alaska Native and Native Hawaiian Serving Institutions (ANNH) are eligible to compete for, or receive, awards made under this announcement. Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement. Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement.",
@@ -2786,16 +2584,16 @@
       "cost_sharing": false,
       "applicant_types": [
         {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
         }
       ],
       "eligibility_text": "Federally recognized Tribe as defined by 25 U.S.C. 1603 (14); Tribal organization as defined by 25 U.S.C. 1603 (26).",
@@ -3086,8 +2884,20 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "01",
@@ -3098,28 +2908,16 @@
           "label": "City or township governments"
         },
         {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "05",
           "label": "Independent school districts"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "",
@@ -3229,24 +3027,24 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "23",
           "label": "Small businesses"
         },
         {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
           "id": "20",
           "label": "Private institutions of higher education"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         }
       ],
       "eligibility_text": "Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement.",
@@ -3697,16 +3495,12 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "00",
           "label": "State governments"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "23",
@@ -3721,16 +3515,20 @@
           "label": "Private institutions of higher education"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
         }
       ],
       "eligibility_text": "Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement.",
@@ -3913,6 +3711,7 @@
         "rural education",
         "rural community development",
         "museum library learning",
+        "small business technical assistance rural",
         "humanities community"
       ],
       "verdict": "needs review",
@@ -4054,52 +3853,52 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "02",
           "label": "City or township governments"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
           "id": "04",
           "label": "Special district governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
+          "id": "05",
+          "label": "Independent school districts"
         },
         {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
-          "id": "05",
-          "label": "Independent school districts"
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "All domestic public or private, non-profit or for-profit entities including domestic faith-based and community-based organizations, tribes and tribal organizations. The applicant organization may be located in a rural or urban area, but must have demonstrated experience serving, or capacity to serve, rural underserved populations.",
@@ -4268,6 +4067,22 @@
       "cost_sharing": true,
       "applicant_types": [
         {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
           "id": "02",
           "label": "City or township governments"
         },
@@ -4280,24 +4095,8 @@
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
         },
         {
           "id": "13",
@@ -4361,44 +4160,44 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "20",
           "label": "Private institutions of higher education"
         },
         {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
           "id": "00",
           "label": "State governments"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. \u00a7 3122) (PWEDA) and EDA\u2019s regulation at 13 C.F.R. \u00a7 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. \u00a7 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
@@ -4458,40 +4257,40 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. \u00a7 3122) (PWEDA) and EDA\u2019s regulation at 13 C.F.R. \u00a7 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. \u00a7 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
@@ -4551,8 +4350,32 @@
       "cost_sharing": true,
       "applicant_types": [
         {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
           "id": "04",
           "label": "Special district governments"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "12",
@@ -4563,32 +4386,8 @@
           "label": "City or township governments"
         },
         {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
         }
       ],
       "eligibility_text": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. \u00a7 3122) (PWEDA) and EDA\u2019s regulation at 13 C.F.R. \u00a7 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. \u00a7 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
@@ -4648,16 +4447,20 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "04",
+          "label": "Special district governments"
         },
         {
           "id": "02",
           "label": "City or township governments"
         },
         {
-          "id": "04",
-          "label": "Special district governments"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
         },
         {
           "id": "01",
@@ -4668,20 +4471,16 @@
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
           "id": "13",
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         }
       ],
       "eligibility_text": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. \u00a7 3122) (PWEDA) and EDA\u2019s regulation at 13 C.F.R. \u00a7 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. \u00a7 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
@@ -4741,10 +4540,6 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
@@ -4753,28 +4548,32 @@
           "label": "City or township governments"
         },
         {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
           "id": "04",
           "label": "Special district governments"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "00",
           "label": "State governments"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "01",
           "label": "County governments"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         }
       ],
       "eligibility_text": "Pursuant to section 3 of the Public Works and Economic Development Act of 1965 (42 U.S.C. \u00a7 3122) (PWEDA) and EDA\u2019s regulation at 13 C.F.R. \u00a7 300.3, the following types of entities are eligible to receive funding assistance from EDA: 1. District Organizations (as defined in 13 C.F.R. \u00a7 300.3); 2. Indian Tribes or a consortium of Indian Tribes; 3. States, cities, or other political subdivisions of a State, including a special purpose unit of a State or local government engaged in economic or infrastructure development activities, or a consortium of political subdivisions; 4. Institutions of higher education or a consortium of institutions of higher education; or 5. Public or private non-profit organizations or associations acting in cooperation with officials of a political subdivision of a State.",
@@ -4834,68 +4633,68 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
           "id": "08",
           "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
         }
       ],
       "eligibility_text": "Only domestic organizations are eligible. \"Domestic\" means the 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the Northern Mariana Islands, American Samoa, Guam, the U.S. Virgin Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau. Faith-based organizations are eligible.",
@@ -5004,16 +4803,16 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "20",
           "label": "Private institutions of higher education"
         },
         {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "See \"Description\" below and Full Announcement for eligibility requirements.",
@@ -5132,6 +4931,7 @@
       "last_updated": "Aug 07, 2026 02:56:59 PM EDT",
       "matched_searches": [
         "STEM education",
+        "science education youth",
         "rural education",
         "workforce training",
         "arts education",
@@ -5677,16 +5477,16 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "01",
           "label": "County governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
         },
         {
           "id": "02",
@@ -5752,64 +5552,64 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
+          "id": "01",
+          "label": "County governments"
         },
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
+          "id": "04",
+          "label": "Special district governments"
         },
         {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
         },
         {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "20",
           "label": "Private institutions of higher education"
         },
         {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
         }
       ],
       "eligibility_text": "Eligible applicants include domestic public or private, non-profit or for-profit entities including:Domestic faith-based and community-based organizationsTribes and tribal organizationsFederally Qualified Health Centers (FQHCs)Community Health CentersRural Health Clinics (RHCs)Hospitals,Rural Emergency Hospitals (REH) The applicant organization may be located in a rural or urban area, but must have demonstrated experience serving, or capacity to serve, populations in rural areas.",
@@ -5927,36 +5727,36 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "05",
           "label": "Independent school districts"
         },
         {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "00",
@@ -5967,24 +5767,24 @@
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "23",
           "label": "Small businesses"
+        },
+        {
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
@@ -6036,64 +5836,64 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
         },
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "22",
           "label": "For profit organizations other than small businesses"
         },
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "23",
+          "label": "Small businesses"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
           "id": "00",
           "label": "State governments"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "01",
+          "label": "County governments"
         }
       ],
       "eligibility_text": "You can apply if you are a domestic public or private, non-profit or for-profit entity. \"Domestic\" means the 50 states, the District of Columbia, the Commonwealth of Puerto Rico, the Northern Mariana Islands, American Samoa, Guam, the U.S. Virgin Islands, the Federated States of Micronesia, the Republic of the Marshall Islands, and the Republic of Palau.RCORP-Evaluation activities may only support HRSA-designated rural counties and rural census tracts.",
@@ -6211,16 +6011,16 @@
           "label": "County governments"
         },
         {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
           "id": "02",
           "label": "City or township governments"
         },
         {
           "id": "00",
           "label": "State governments"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         }
       ],
       "eligibility_text": "The Office of Local Defense Community Cooperation may award grants under this Notice to entities of state or local government. \u201cState\u201d and \u201clocal government\u201d are defined in 2 C.F.R. Part 200.1. 2 C.F.R. Part 200.331-.333 also prescribes how eligible entities (state and local governments) that receive funding under the Community Noise Mitigation Program may act as pass-through entities.",
@@ -6327,68 +6127,68 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "20",
-          "label": "Private institutions of higher education"
+          "id": "05",
+          "label": "Independent school districts"
         },
         {
           "id": "08",
           "label": "Public housing authorities/Indian housing authorities"
         },
         {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
           "id": "13",
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
         },
         {
           "id": "02",
           "label": "City or township governments"
         },
         {
-          "id": "05",
-          "label": "Independent school districts"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
           "id": "04",
           "label": "Special district governments"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
         }
       ],
       "eligibility_text": "Additional information to be provided in the NOFO.",
@@ -6441,64 +6241,64 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
         {
           "id": "08",
           "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "RCORP-Overdose Response services and activities may only support HRSA-designated rural counties and rural census tracts.",
@@ -6617,64 +6417,64 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "23",
           "label": "Small businesses"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
         }
       ],
       "eligibility_text": "Eligible entities include those with proven experience and expertise in: Injury, violence, overdose, and suicide preventionImplementing injury, violence, overdose, and suicide prevention strategiesSupporting state, local, territorial, and tribal health departmentsWorking with populations in tribal communities. Additionally, applicant organizations should have a public health-oriented mission and the capacity to support rapid, evidence-based response to emergent public health threats.",
@@ -6726,14 +6526,6 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "05",
-          "label": "Independent school districts"
-        },
-        {
           "id": "00",
           "label": "State governments"
         },
@@ -6742,52 +6534,60 @@
           "label": "County governments"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "02",
           "label": "City or township governments"
         },
         {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
+          "id": "04",
+          "label": "Special district governments"
         },
         {
           "id": "08",
           "label": "Public housing authorities/Indian housing authorities"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "20",
+          "label": "Private institutions of higher education"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
         },
         {
           "id": "99",
           "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
         },
         {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "05",
+          "label": "Independent school districts"
         }
       ],
       "eligibility_text": "Additional Eligibility Information to be included in the NOFO",
@@ -6848,16 +6648,20 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "00",
-          "label": "State governments"
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "04",
           "label": "Special district governments"
         },
         {
-          "id": "02",
-          "label": "City or township governments"
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "06",
@@ -6872,8 +6676,16 @@
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
         },
         {
           "id": "20",
@@ -6886,18 +6698,6 @@
         {
           "id": "01",
           "label": "County governments"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
         }
       ],
       "eligibility_text": "Other Eligible ApplicantsEligible Agencies of the Federal Government;U.S. Territory or Possession;",
@@ -6950,64 +6750,64 @@
       "cost_sharing": true,
       "applicant_types": [
         {
-          "id": "04",
-          "label": "Special district governments"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
+          "id": "22",
+          "label": "For profit organizations other than small businesses"
         },
         {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
         },
         {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "22",
-          "label": "For profit organizations other than small businesses"
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "05",
           "label": "Independent school districts"
         },
         {
-          "id": "01",
-          "label": "County governments"
+          "id": "04",
+          "label": "Special district governments"
+        },
+        {
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         }
       ],
       "eligibility_text": "Independent School Districts Public Housing Authorities/Indian Housing Authorities Native American Tribal Organizations (other than Federally recognized tribal governments) Faith-based or Community-based Organizations Regional Organizations Bona Fide Agents: a Bona Fide Agent is an agency/organization identified by the state as eligible to submit an application under the state eligibility in lieu of a state application. If applying as a bona fide agent of a state or local government, a legal, binding agreement from the state or local government as documentation of the status is required. Attach with \"Other Attachment Forms\" when submitting via Grants.gov (https://www.grants.gov/ ) Federally Funded Research and Development Centers (FFRDCs): FFRDCs are operated, managed, and/or administered by a university or consortium of universities, other not-for-profit or nonprofit organization, or an industrial firm, as an autonomous organization or as an identifiable separate operating unit of a parent organization. A FFRDC meets some special long-term research or development need which cannot be met as effectively by an agency's existing in-house or contractor resources. FFRDC's enable agencies to use private sector resources to accomplish tasks that are integral to the mission and operation of the sponsoring agency. For more information on FFRDCs, go to https://gov.ecfr.io/cgi-bin/searchECFR.",
@@ -7125,32 +6925,32 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "00",
-          "label": "State governments"
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
         },
         {
           "id": "11",
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
-          "id": "99",
-          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
-        },
-        {
-          "id": "02",
-          "label": "City or township governments"
-        },
-        {
           "id": "01",
           "label": "County governments"
         },
         {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "99",
+          "label": "Unrestricted (i.e., open to any type of entity above), subject to any clarification in text field entitled \"Additional Information on Eligibility\""
         },
         {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
+          "id": "02",
+          "label": "City or township governments"
         }
       ],
       "eligibility_text": "Other eligible applicants include multi-jurisdictional entities, metropolitan planning organizations, resident-controlled MHCs, cooperatives, non-profit entities (including consortia of non-profit entities), CDFIs, Tribal Applicants, and entities that partner with one or several residents of such eligible Manufactured Housing Communities or that propose to implement a grant program that would assist residents of such eligible Manufactured Housing Communities. Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement.",
@@ -7176,81 +6976,6 @@
       "relevance_terms": [
         "title:community",
         "category:Community Development"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "364018",
-      "number": "SWMFY27",
-      "title": "Solid Waste Management Grant Program",
-      "agency": "Rural Utilities Service",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/364018",
-      "open_date": "2026-10-01",
-      "close_date": "2026-12-31",
-      "close_date_note": "estimated",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "rural education",
-        "rural community development",
-        "workforce training",
-        "agriculture youth education",
-        "small business technical assistance rural",
-        "humanities community"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": 0,
-      "relevance_terms": [],
-      "top_pick": false
-    },
-    {
-      "id": "359996",
-      "number": "NNH25ZDA001N-RRNES",
-      "title": "ROSES 2025: A.4 Rapid Response and Novel Research in Earth Science",
-      "agency": "NASA Headquarters",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/359996",
-      "open_date": "2025-07-11",
-      "close_date": "2026-12-31",
-      "close_date_note": "estimated",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "science education youth",
-        "informal science learning",
-        "workforce training",
-        "computer science education"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": 0,
-      "relevance_terms": [
-        "title:science",
-        "title:-research"
       ],
       "top_pick": false
     },
@@ -7346,6 +7071,7 @@
       "matched_searches": [
         "STEM education",
         "rural education",
+        "workforce training",
         "arts education",
         "museum library learning",
         "agriculture youth education"
@@ -8212,6 +7938,7 @@
         "rural education",
         "rural community development",
         "museum library learning",
+        "small business technical assistance rural",
         "humanities community"
       ],
       "verdict": "not screened",
@@ -8313,7 +8040,8 @@
       "last_updated": "",
       "matched_searches": [
         "rural education",
-        "museum library learning"
+        "museum library learning",
+        "small business technical assistance rural"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -8346,7 +8074,8 @@
       "last_updated": "",
       "matched_searches": [
         "rural education",
-        "museum library learning"
+        "museum library learning",
+        "small business technical assistance rural"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -10812,6 +10541,7 @@
         "STEM education",
         "science education youth",
         "rural education",
+        "workforce training",
         "arts education",
         "agriculture youth education",
         "computer science education",
@@ -14639,6 +14369,39 @@
       "top_pick": false
     },
     {
+      "id": "360644",
+      "number": "RFA-HD-27-002",
+      "title": "Autism Centers of Excellence P50",
+      "agency": "National Institutes of Health",
+      "status": "forecasted",
+      "url": "https://www.grants.gov/search-results-detail/360644",
+      "open_date": "2025-09-23",
+      "close_date": null,
+      "close_date_note": "not yet announced (forecast)",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "informal science learning",
+        "small business technical assistance rural"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": 0,
+      "relevance_terms": [],
+      "top_pick": false
+    },
+    {
       "id": "364462",
       "number": "HHS-2027-ACL-AOA-PPUC-0069",
       "title": "Information and Planning: Understanding the Capacity of the Aging Network",
@@ -15399,38 +15162,6 @@
       "top_pick": false
     },
     {
-      "id": "360644",
-      "number": "RFA-HD-27-002",
-      "title": "Autism Centers of Excellence P50",
-      "agency": "National Institutes of Health",
-      "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/360644",
-      "open_date": "2025-09-23",
-      "close_date": null,
-      "close_date_note": "not yet announced (forecast)",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "small business technical assistance rural"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": 0,
-      "relevance_terms": [],
-      "top_pick": false
-    },
-    {
       "id": "327763",
       "number": "W81XWH-21-NFRP-OUTREACH",
       "title": "NFRP Outreach and Invitation for Response",
@@ -16023,16 +15754,16 @@
       "cost_sharing": false,
       "applicant_types": [
         {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
           "id": "00",
           "label": "State governments"
         },
         {
           "id": "25",
           "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "1. Eligible applicants for the CHC award under this NOFO must satisfy the following criteria. Applicant must be approved to participate in the HUD Housing Counseling Program prior to the NOFO issue date. In addition, SHFAs are eligible for this NOFO if they possess statutory authority to provide housing counseling throughout their entire state and adhere to all program requirements outlined in 24 CFR Part 214, HUD Handbook 7610.1, and other governing policies and requirements.2. Eligible applicants for the HCT awards under this NOFO must satisfy the following criteria. Be a non-profit organization, other than an institution of higher education with at least two years of experience providing housing counseling training services nationwide to housing counselors employed by housing counseling agencies participating in HUD\"s Housing Counseling Program.3. Limits on Applicants. Applicants and Subgrantees are prohibited from receiving FY 2025 Housing Counseling Program grant funding from multiple sources. For example, receiving funding under this NOFO as both a direct Grantee (e.g. LHCA) and as a Subgrantee of an Intermediary or SHFA is prohibited. Likewise, receiving funding under this NOFO as a Subgrantee of two different Intermediaries/SHFAs is prohibited.4. Affiliations. Subgrantees must maintain the same network affiliation for all awards under this NOFO. For example, a Subgrantee that receives a subgrant from an Intermediary, SHFA, or MSO for the FY 2025 Comprehensive Housing Counseling NOFO cannot receive a subgrant from a different Intermediary, SHFA, or MSO for the FY 2025 MSI Initiative. HUD may grant approval for different network affiliations on a case-by-case basis.5. CHC MSI Initiative Award Additional Eligibility Requirement. Applicants wishing to apply for this award must also submit an application for the Comprehensive Housing Counseling NOFO. See Section I.B.3. Individuals, foreign entities, and sole proprietorship organizations are not eligible to compete for, or receive, awards made under this announcement.",
@@ -16077,20 +15808,16 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "00",
-          "label": "State governments"
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
+          "id": "23",
+          "label": "Small businesses"
         },
         {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
+          "id": "13",
+          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
         },
         {
           "id": "06",
@@ -16101,44 +15828,48 @@
           "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
-          "id": "13",
-          "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
-        },
-        {
-          "id": "21",
-          "label": "Individuals"
+          "id": "02",
+          "label": "City or township governments"
         },
         {
           "id": "04",
           "label": "Special district governments"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
           "id": "22",
           "label": "For profit organizations other than small businesses"
         },
         {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+          "id": "00",
+          "label": "State governments"
         },
         {
           "id": "20",
           "label": "Private institutions of higher education"
         },
         {
+          "id": "21",
+          "label": "Individuals"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
           "id": "05",
           "label": "Independent school districts"
         },
         {
-          "id": "02",
-          "label": "City or township governments"
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
         }
       ],
       "eligibility_text": "Any public or private nonprofit entity is eligible to apply.",
@@ -16171,41 +15902,6 @@
         "technical assistance",
         "-health",
         "category:Health"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "364187",
-      "number": "G27AS00046",
-      "title": "Cooperative Agreement for affiliated Partner with Colorado Plateau Cooperative Ecosystem Studies Unit",
-      "agency": "Geological Survey",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/364187",
-      "open_date": "2026-10-30",
-      "close_date": "2026-12-31",
-      "close_date_note": "estimated",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "informal science learning",
-        "computer science education"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -2,
-      "relevance_terms": [
-        "title:-cooperative agreement for"
       ],
       "top_pick": false
     },
@@ -16570,6 +16266,7 @@
         "science education youth",
         "informal science learning",
         "rural education",
+        "rural community development",
         "workforce training",
         "arts education",
         "agriculture youth education",
@@ -17174,48 +16871,48 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
-        },
-        {
-          "id": "06",
-          "label": "Public and State controlled institutions of higher education"
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
         },
         {
           "id": "22",
           "label": "For profit organizations other than small businesses"
         },
         {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
           "id": "07",
           "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
         },
         {
           "id": "05",
           "label": "Independent school districts"
         },
         {
-          "id": "23",
-          "label": "Small businesses"
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "00",
           "label": "State governments"
         },
         {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
           "id": "12",
           "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+        },
+        {
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "06",
+          "label": "Public and State controlled institutions of higher education"
         }
       ],
       "eligibility_text": "Foreign components, as defined in the NIH Grants Policy Statement, are allowed.",
@@ -17248,48 +16945,6 @@
         "-research",
         "-health",
         "category:Health"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "362029",
-      "number": "USDA-NIFA-TCRGP-011697",
-      "title": "Tribal Colleges Research Grants Program",
-      "agency": "National Institute of Food and Agriculture",
-      "status": "posted",
-      "url": "https://www.grants.gov/search-results-detail/362029",
-      "open_date": "2026-04-22",
-      "close_date": "2026-12-31",
-      "close_date_note": "estimated",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "STEM education",
-        "science education youth",
-        "informal science learning",
-        "rural education",
-        "workforce training",
-        "arts education",
-        "museum library learning",
-        "agriculture youth education",
-        "computer science education"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -4,
-      "relevance_terms": [
-        "title:-research"
       ],
       "top_pick": false
     },
@@ -17913,6 +17568,7 @@
         "STEM education",
         "science education youth",
         "rural education",
+        "workforce training",
         "arts education",
         "agriculture youth education",
         "computer science education"
@@ -18028,6 +17684,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "STEM education",
         "rural education",
         "workforce training",
         "arts education",
@@ -18109,6 +17766,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "STEM education",
         "informal science learning",
         "rural education",
         "rural community development",
@@ -18881,6 +18539,7 @@
       "matched_searches": [
         "STEM education",
         "rural education",
+        "workforce training",
         "arts education",
         "agriculture youth education",
         "small business technical assistance rural"
@@ -18969,7 +18628,8 @@
         "museum library learning",
         "agriculture youth education",
         "computer science education",
-        "small business technical assistance rural"
+        "small business technical assistance rural",
+        "humanities community"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -19694,6 +19354,7 @@
       "last_updated": "",
       "matched_searches": [
         "STEM education",
+        "science education youth",
         "rural education",
         "rural community development",
         "workforce training",
@@ -19755,6 +19416,47 @@
       "relevance_terms": [
         "title:science",
         "title:-drug"
+      ],
+      "top_pick": false
+    },
+    {
+      "id": "363502",
+      "number": "HHS-2027-IHS-UIHP3-0001",
+      "title": "Urban Indian Health Program - Education & Research",
+      "agency": "Indian Health Service",
+      "status": "forecasted",
+      "url": "https://www.grants.gov/search-results-detail/363502",
+      "open_date": "2026-08-06",
+      "close_date": null,
+      "close_date_note": "not yet announced (forecast)",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "STEM education",
+        "science education youth",
+        "rural education",
+        "arts education",
+        "agriculture youth education",
+        "computer science education"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -4,
+      "relevance_terms": [
+        "title:education",
+        "title:-research",
+        "title:-health"
       ],
       "top_pick": false
     },
@@ -19954,13 +19656,13 @@
       "top_pick": false
     },
     {
-      "id": "363502",
-      "number": "HHS-2027-IHS-UIHP3-0001",
-      "title": "Urban Indian Health Program - Education & Research",
-      "agency": "Indian Health Service",
+      "id": "363246",
+      "number": "PAR-28-004",
+      "title": "Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant for the Clinical and Translational Science Awards Program",
+      "agency": "National Institutes of Health",
       "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/363502",
-      "open_date": "2026-08-06",
+      "url": "https://www.grants.gov/search-results-detail/363246",
+      "open_date": "2026-07-20",
       "close_date": null,
       "close_date_note": "not yet announced (forecast)",
       "award_floor": null,
@@ -19973,11 +19675,12 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
-        "STEM education",
-        "rural education",
-        "arts education",
-        "agriculture youth education",
-        "computer science education"
+        "science education youth",
+        "informal science learning",
+        "rural community development",
+        "workforce training",
+        "computer science education",
+        "humanities community"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -19987,9 +19690,10 @@
       "flags": [],
       "relevance": -4,
       "relevance_terms": [
-        "title:education",
-        "title:-research",
-        "title:-health"
+        "title:science",
+        "title:training",
+        "title:-clinical",
+        "title:-research"
       ],
       "top_pick": false
     },
@@ -20027,47 +19731,6 @@
       "flags": [],
       "relevance": -4,
       "relevance_terms": [
-        "title:-research"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "363246",
-      "number": "PAR-28-004",
-      "title": "Limited Competition: Ruth L. Kirschstein National Research Service Award (NRSA) Institutional Research Training Grant for the Clinical and Translational Science Awards Program",
-      "agency": "National Institutes of Health",
-      "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/363246",
-      "open_date": "2026-07-20",
-      "close_date": null,
-      "close_date_note": "not yet announced (forecast)",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "science education youth",
-        "informal science learning",
-        "workforce training",
-        "computer science education",
-        "humanities community"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -4,
-      "relevance_terms": [
-        "title:science",
-        "title:training",
-        "title:-clinical",
         "title:-research"
       ],
       "top_pick": false
@@ -20772,6 +20435,41 @@
       "top_pick": false
     },
     {
+      "id": "360585",
+      "number": "RFA-HD-26-010",
+      "title": "Maternal Medications and Human Milk Research Center (M2HMRC)",
+      "agency": "National Institutes of Health",
+      "status": "forecasted",
+      "url": "https://www.grants.gov/search-results-detail/360585",
+      "open_date": "2025-09-15",
+      "close_date": null,
+      "close_date_note": "not yet announced (forecast)",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "informal science learning",
+        "small business technical assistance rural"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -4,
+      "relevance_terms": [
+        "title:-research"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "364126",
       "number": "RFA-HD-28-001",
       "title": "Discovery Gateway to Reproductive Health Innovation",
@@ -21069,40 +20767,6 @@
       "last_updated": "",
       "matched_searches": [
         "workforce training"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -4,
-      "relevance_terms": [
-        "title:-research"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "360585",
-      "number": "RFA-HD-26-010",
-      "title": "Maternal Medications and Human Milk Research Center (M2HMRC)",
-      "agency": "National Institutes of Health",
-      "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/360585",
-      "open_date": "2025-09-15",
-      "close_date": null,
-      "close_date_note": "not yet announced (forecast)",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "small business technical assistance rural"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -22021,7 +21685,8 @@
         "arts education",
         "agriculture youth education",
         "computer science education",
-        "small business technical assistance rural"
+        "small business technical assistance rural",
+        "humanities community"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -22458,6 +22123,50 @@
       "top_pick": false
     },
     {
+      "id": "363986",
+      "number": "CDC-RFA-DP-27-0076",
+      "title": "Promoting Cancer Surveillance Workforce, Education, and Data Use",
+      "agency": "Centers for Disease Control - NCCDPHP",
+      "status": "forecasted",
+      "url": "https://www.grants.gov/search-results-detail/363986",
+      "open_date": "2026-09-28",
+      "close_date": null,
+      "close_date_note": "not yet announced (forecast)",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "STEM education",
+        "science education youth",
+        "rural education",
+        "workforce training",
+        "arts education",
+        "agriculture youth education",
+        "computer science education",
+        "small business technical assistance rural"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -8,
+      "relevance_terms": [
+        "title:education",
+        "title:workforce",
+        "title:-surveillance",
+        "title:-cancer"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "364127",
       "number": "RFA-HD-28-002",
       "title": "Prevention and Treatment through a Comprehensive Care Continuum for HIV-affected Adolescents in Resource-Constrained Settings--Implementation Science Network (PATC3H-IN)",
@@ -22497,49 +22206,6 @@
         "title:science",
         "title:-hiv",
         "title:-prevention"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "363986",
-      "number": "CDC-RFA-DP-27-0076",
-      "title": "Promoting Cancer Surveillance Workforce, Education, and Data Use",
-      "agency": "Centers for Disease Control - NCCDPHP",
-      "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/363986",
-      "open_date": "2026-09-28",
-      "close_date": null,
-      "close_date_note": "not yet announced (forecast)",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "STEM education",
-        "rural education",
-        "workforce training",
-        "arts education",
-        "agriculture youth education",
-        "computer science education",
-        "small business technical assistance rural"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -8,
-      "relevance_terms": [
-        "title:education",
-        "title:workforce",
-        "title:-surveillance",
-        "title:-cancer"
       ],
       "top_pick": false
     },
@@ -24040,64 +23706,64 @@
       "cost_sharing": false,
       "applicant_types": [
         {
-          "id": "05",
-          "label": "Independent school districts"
-        },
-        {
-          "id": "25",
-          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
-        },
-        {
-          "id": "00",
-          "label": "State governments"
-        },
-        {
-          "id": "11",
-          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
-        },
-        {
           "id": "02",
           "label": "City or township governments"
-        },
-        {
-          "id": "20",
-          "label": "Private institutions of higher education"
-        },
-        {
-          "id": "01",
-          "label": "County governments"
         },
         {
           "id": "06",
           "label": "Public and State controlled institutions of higher education"
         },
         {
+          "id": "00",
+          "label": "State governments"
+        },
+        {
           "id": "13",
           "label": "Nonprofits that do not have a 501(c)(3) status with the IRS, other than institutions of higher education"
-        },
-        {
-          "id": "07",
-          "label": "Native American tribal governments (Federally recognized)"
-        },
-        {
-          "id": "08",
-          "label": "Public housing authorities/Indian housing authorities"
-        },
-        {
-          "id": "23",
-          "label": "Small businesses"
         },
         {
           "id": "04",
           "label": "Special district governments"
         },
         {
-          "id": "12",
-          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
+          "id": "05",
+          "label": "Independent school districts"
+        },
+        {
+          "id": "23",
+          "label": "Small businesses"
+        },
+        {
+          "id": "20",
+          "label": "Private institutions of higher education"
         },
         {
           "id": "22",
           "label": "For profit organizations other than small businesses"
+        },
+        {
+          "id": "07",
+          "label": "Native American tribal governments (Federally recognized)"
+        },
+        {
+          "id": "25",
+          "label": "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+        },
+        {
+          "id": "11",
+          "label": "Native American tribal organizations (other than Federally recognized tribal governments)"
+        },
+        {
+          "id": "08",
+          "label": "Public housing authorities/Indian housing authorities"
+        },
+        {
+          "id": "01",
+          "label": "County governments"
+        },
+        {
+          "id": "12",
+          "label": "Nonprofits having a 501(c)(3) status with the IRS, other than institutions of higher education"
         }
       ],
       "eligibility_text": "Other Eligible ApplicantsIndian/Native American Tribal Governments (Other than Federally Recognized);Eligible Agencies of the Federal Government;U.S. Territory or Possession;Faith-based or Community-based Organizations;Regional Organizations;Non-domestic (non-U.S.) Entities (Foreign Institutions).",
@@ -24442,6 +24108,7 @@
       "last_updated": "",
       "matched_searches": [
         "STEM education",
+        "rural education",
         "arts education",
         "museum library learning"
       ],
@@ -25100,6 +24767,44 @@
       "top_pick": false
     },
     {
+      "id": "363496",
+      "number": "HHS-2027-IHS-SPIP-0001",
+      "title": "Suicide Prevention, Intervention, and Postvention",
+      "agency": "Indian Health Service",
+      "status": "forecasted",
+      "url": "https://www.grants.gov/search-results-detail/363496",
+      "open_date": "2026-08-06",
+      "close_date": null,
+      "close_date_note": "not yet announced (forecast)",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "science education youth",
+        "rural community development",
+        "agriculture youth education",
+        "humanities community"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -12,
+      "relevance_terms": [
+        "title:-suicide",
+        "title:-prevention"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "360643",
       "number": "RFA-HD-27-001",
       "title": "Autism Centers of Excellence R01",
@@ -25208,43 +24913,6 @@
       "relevance": -12,
       "relevance_terms": [
         "title:-embassy"
-      ],
-      "top_pick": false
-    },
-    {
-      "id": "363496",
-      "number": "HHS-2027-IHS-SPIP-0001",
-      "title": "Suicide Prevention, Intervention, and Postvention",
-      "agency": "Indian Health Service",
-      "status": "forecasted",
-      "url": "https://www.grants.gov/search-results-detail/363496",
-      "open_date": "2026-08-06",
-      "close_date": null,
-      "close_date_note": "not yet announced (forecast)",
-      "award_floor": null,
-      "award_ceiling": null,
-      "award_text": "not stated",
-      "cost_sharing": null,
-      "applicant_types": [],
-      "eligibility_text": "",
-      "categories": [],
-      "summary": "",
-      "last_updated": "",
-      "matched_searches": [
-        "science education youth",
-        "agriculture youth education",
-        "humanities community"
-      ],
-      "verdict": "not screened",
-      "reasons": [
-        "Title did not match The STEAMery's programs, so it was not checked in detail"
-      ],
-      "evidence": [],
-      "flags": [],
-      "relevance": -12,
-      "relevance_terms": [
-        "title:-suicide",
-        "title:-prevention"
       ],
       "top_pick": false
     },
@@ -25760,7 +25428,8 @@
         "STEM education",
         "rural education",
         "workforce training",
-        "arts education"
+        "arts education",
+        "agriculture youth education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -26704,6 +26373,7 @@
       "last_updated": "",
       "matched_searches": [
         "rural education",
+        "workforce training",
         "agriculture youth education",
         "small business technical assistance rural"
       ],
@@ -26741,6 +26411,7 @@
       "last_updated": "",
       "matched_searches": [
         "rural education",
+        "workforce training",
         "agriculture youth education",
         "small business technical assistance rural"
       ],
@@ -27047,7 +26718,8 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
-        "informal science learning"
+        "informal science learning",
+        "computer science education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -27460,6 +27132,41 @@
       "top_pick": false
     },
     {
+      "id": "361208",
+      "number": "RFA-DC-28-002",
+      "title": "Coordinating Center for National Resource Network for the Study of Human Auditory and Vestibular Disorders (U24 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "url": "https://www.grants.gov/search-results-detail/361208",
+      "open_date": "2026-10-20",
+      "close_date": "2027-03-05",
+      "close_date_note": "estimated",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "arts education"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -18,
+      "relevance_terms": [
+        "title:-clinical trial",
+        "title:-clinical"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "361831",
       "number": "RFA-AI-28-030",
       "title": "Cooperative Program for Modeling Clinical Transplantation (CPMCT) (U01 Clinical Trial Not Allowed)",
@@ -27754,7 +27461,8 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
-        "informal science learning"
+        "informal science learning",
+        "computer science education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -28595,6 +28303,7 @@
         "STEM education",
         "rural education",
         "arts education",
+        "agriculture youth education",
         "small business technical assistance rural"
       ],
       "verdict": "not screened",
@@ -28630,6 +28339,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "STEM education",
         "rural education",
         "workforce training",
         "arts education",
@@ -30803,6 +30513,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "rural education",
         "rural community development",
         "arts education",
         "museum library learning",
@@ -30884,6 +30595,7 @@
         "informal science learning",
         "rural education",
         "arts education",
+        "agriculture youth education",
         "computer science education"
       ],
       "verdict": "not screened",
@@ -31117,6 +30829,42 @@
       "matched_searches": [
         "rural community development",
         "humanities community"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -22,
+      "relevance_terms": [
+        "title:-clinical trial",
+        "title:-clinical",
+        "title:-research"
+      ],
+      "top_pick": false
+    },
+    {
+      "id": "357545",
+      "number": "RFA-DA-26-056",
+      "title": "Accelerating the Pace of Substance Use Research Using Existing Data (R21 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "url": "https://www.grants.gov/search-results-detail/357545",
+      "open_date": "2024-12-05",
+      "close_date": "2027-12-03",
+      "close_date_note": "estimated",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "informal science learning"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -31975,6 +31723,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "rural education",
         "arts education"
       ],
       "verdict": "not screened",
@@ -34003,7 +33752,8 @@
         "rural education",
         "workforce training",
         "arts education",
-        "museum library learning"
+        "museum library learning",
+        "agriculture youth education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -34164,6 +33914,42 @@
         "arts education",
         "agriculture youth education",
         "humanities community"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -28,
+      "relevance_terms": [
+        "title:-clinical trial",
+        "title:-clinical",
+        "title:-cancer"
+      ],
+      "top_pick": false
+    },
+    {
+      "id": "361438",
+      "number": "PAR-28-014",
+      "title": "Early-Onset Cancers: Investigating Etiology, Mechanisms, and Early Detection Strategies (RP1 Clinical Trials Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "url": "https://www.grants.gov/search-results-detail/361438",
+      "open_date": "2026-10-14",
+      "close_date": "2029-10-11",
+      "close_date_note": "estimated",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "arts education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -34371,6 +34157,42 @@
       "top_pick": false
     },
     {
+      "id": "357018",
+      "number": "PAR-25-079",
+      "title": "Academic-Industrial Partnerships (AIP) to Translate and Validate In Vivo Imaging Systems (R01 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "url": "https://www.grants.gov/search-results-detail/357018",
+      "open_date": "2024-11-06",
+      "close_date": "2027-01-07",
+      "close_date_note": "estimated",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "informal science learning"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -30,
+      "relevance_terms": [
+        "title:-clinical trial",
+        "title:-clinical",
+        "title:-r01"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "357137",
       "number": "RFA-MH-26-170",
       "title": "BRAIN Initiative: Development and Validation of Novel Tools to Probe Cell-Specific and Circuit-Specific Processes in the Brain (R01 Clinical Trial Not Allowed)",
@@ -34539,7 +34361,8 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
-        "informal science learning"
+        "informal science learning",
+        "computer science education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -34773,7 +34596,8 @@
       "matched_searches": [
         "STEM education",
         "rural education",
-        "arts education"
+        "arts education",
+        "agriculture youth education"
       ],
       "verdict": "not screened",
       "reasons": [
@@ -35048,6 +34872,7 @@
       "last_updated": "",
       "matched_searches": [
         "informal science learning",
+        "computer science education",
         "small business technical assistance rural"
       ],
       "verdict": "not screened",
@@ -35639,6 +35464,43 @@
       "top_pick": false
     },
     {
+      "id": "357544",
+      "number": "RFA-DA-26-055",
+      "title": "Accelerating the Pace of Substance Use Research Using Existing Data (R01 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "status": "posted",
+      "url": "https://www.grants.gov/search-results-detail/357544",
+      "open_date": "2024-12-05",
+      "close_date": "2027-12-03",
+      "close_date_note": "estimated",
+      "award_floor": null,
+      "award_ceiling": null,
+      "award_text": "not stated",
+      "cost_sharing": null,
+      "applicant_types": [],
+      "eligibility_text": "",
+      "categories": [],
+      "summary": "",
+      "last_updated": "",
+      "matched_searches": [
+        "informal science learning"
+      ],
+      "verdict": "not screened",
+      "reasons": [
+        "Title did not match The STEAMery's programs, so it was not checked in detail"
+      ],
+      "evidence": [],
+      "flags": [],
+      "relevance": -34,
+      "relevance_terms": [
+        "title:-clinical trial",
+        "title:-clinical",
+        "title:-r01",
+        "title:-research"
+      ],
+      "top_pick": false
+    },
+    {
       "id": "356236",
       "number": "PAR-24-273",
       "title": "Advancing Healthcare for Older Adults from Populations that Experience Health Disparities (R01 - Clinical Trial Optional)",
@@ -35695,6 +35557,7 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
+        "rural education",
         "arts education",
         "museum library learning"
       ],
@@ -35900,7 +35763,9 @@
       "last_updated": "",
       "matched_searches": [
         "informal science learning",
+        "rural education",
         "workforce training",
+        "arts education",
         "computer science education"
       ],
       "verdict": "not screened",
@@ -36334,7 +36199,8 @@
       "summary": "",
       "last_updated": "",
       "matched_searches": [
-        "informal science learning"
+        "informal science learning",
+        "computer science education"
       ],
       "verdict": "not screened",
       "reasons": [
